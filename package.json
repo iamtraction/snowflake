@@ -32,7 +32,7 @@
     "homepage": "https://github.com/iamtraction/snowflake#readme",
     "devDependencies": {
         "@types/node": "^25.0.3",
-        "eslint": "^9.39.2",
+        "eslint": "^10.3.0",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.50.0"
     },
